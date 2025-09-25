@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* linear-gradient( 135deg, #E8D07A 10%, #5312D6 100%); */
+
+
+/*================= login page =====================*/
+
+/* common to index direction seat signup containers  */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+}
+
+.sub-head {
+    background-image: linear-gradient( 135deg, #14539262 10%, #a73e0d90 100%);  
+    color: #232339;
+    letter-spacing: 0.2em;
+    text-decoration: wavy underline;
+    text-shadow: 2px 2px 2px blanchedalmond;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    margin: 2.5em;
+}
+
+.login-form > label {
+    margin-bottom: 7px;
+    color: #0a0a0a;
+    font-size: large;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px blanchedalmond;
+}
+
+.login-form > input {
+    height: 1.3em;
+    width: 95%;
+    background-color: #232339b0;
+    margin-bottom: 18px;
+    color: white;
+    border-radius: 0.5em;
+}
+
+.nav-btn {
+    height: 1.8em;
+    width: 99%;
+    background-color: #222228;
+    color: white;
+    margin-top: 1em;
+    padding-left: 6.5em;
+    padding-top: 0.2em;
+    border-radius: 1em;
+    box-sizing: border-box;
+}
+
+.container-login, .container-signup {
+     background-image: url('/images/train\ walpaper.jpg') ;
+}
+
+.main-head {
+    font-family: "Bebas Neue", sans-serif;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    font-size: 42px;
+    font-weight: bolder;
+    font-style: normal;
+    padding-left: 60%;
+    background-image: linear-gradient( 135deg, #14539262 10%, #a73e0d90 100%);
+    color: #232339;
+    word-spacing: 2rem;
+    letter-spacing: 1rem;
+    text-shadow: 2px 2px 2px blanchedalmond; 
+}
+
+.main {
+    width: 344px;
+    height: 344px;
+    border: 1px solid black;
+    background-image: linear-gradient( 135deg, #14539262 10%, #a73e0d90 100%);
+}
+
+/* it contains seat page seat heading */
+.login-head, .seat-head{
+    padding-left: 5.5em;
+}
+
+.links-login {
+    display: flex;
+    justify-content: space-around;
+}
+
+.login-link{
+    color: #ebebf9;
+    font-weight: bolder;
+    text-shadow: 3px 2px 2px black;
+}
+
+/*================= direction =====================*/
+
+.container-direction {
+    background-image: url('/images/tw4.jpg') ;
+}
+
+.direction-head {
+    padding-left: 4em;
+}
+
+
+/*================= seat page =====================*/
+
+.container-seat {
+    background-image: url('/images/tw4.jpg') ;
+}
+
+.seat-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2em 1em;
+    margin-bottom: 1em;
+}
+
+/*============== payment page =====================*/
+
+.container-last {
+    background-image: url('/images/payment.jpg');
+}
+
+.payment {
+    width: 60%;
+    height: 389px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    background-color: rgba(255, 255, 255, 0.543);
+    padding: 2.5em;
+}
+
+.head-payment {
+    padding-left: 34%;
+    /* border: 1px solid; */
+    margin-bottom: 1em;
+}
+
+.first-row, .third-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.first-colum, .second-colum, .second-row, .t-one-colum, .t-two-colum {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2em;
+}
+
+.payment-lab {
+    font-size: larger;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.payment-inp {
+    height: 1.6em;
+}
+
+.owner-inp {
+    width: 38em;
+}
+
+.cvv-inp {
+    width: 5em;
+}
+
+select {
+    height: 1.9em;
+    width: 4em;
+    margin-right: 1em;
+}
+
+.payment-method-img {
+    width: 15em;
+    height: 3em;
+}
+
+.payment-link {
+    display: block;
+    width: 100%; 
+    height: 1.5em; 
+    background-color: rgb(133, 7, 179);
+    color: #ebebf9;
+    padding-top: 4px;
+    box-sizing: border-box;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
+
+
+/* pseudo classes */
+.login-form > input:hover {
+    background-color: #232339e3;
+}
+
+.nav-btn:hover {
+    background-color: #2323395a;
+    color: black;
+    font-weight: bolder;
+}
+
+.login-link:hover {
+    color: #5b5bdd;
+}
+
+.payment-link:hover {
+    background-color:rgb(185, 61, 230); ;
+}
+
+
+/* ---------------Exit btn -----------*/
+.exits {
+    position: relative;
+}
+.exit {
+    position: fixed;
+    top:94%;
+    right:0em;
+    background-color: black;
+    color: white;
+    font-size: 1.3em;
+}

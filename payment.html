@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    <!-- fontaweswome -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container container-last">
+        <div class="payment">
+            <h2 class="head-payment">Confirm Your Payment</h2>
+            <div class="first-row">
+
+                <div class="first-colum">
+                    <label for="" class="payment-lab">Owner</label>
+                    <input type="text" class="payment-inp owner-inp">
+                </div>
+                <div class="second-colum">
+                    <label class="payment-lab" for="">CVV</label>
+                    <input class="payment-inp cvv-inp" type="password" id="username" name="username" maxlength="3">
+                </div>
+
+            </div>
+
+            <div class="second-row">
+                <label class="payment-lab" for="">Card Number</label>
+                <input class="payment-inp" type="number">
+            </div>
+
+            <div class="third-row">
+
+                <div class="t-one-colum">
+                    <label class="payment-lab" for="">Expiration Date</label>
+                    <div>
+                        <select name="date" id="date">
+                            <option value="jan">Jan<option>
+                            <option value="feb">Feb<option>
+                            <option value="mar">Mar<option>
+                            <option value="apr">Apr<option>
+                            <option value="may">May<option>
+                            <option value="jun">Jun<option>
+                            <option value="jul">Jul<option>
+                            <option value="aug">Aug<option>
+                            <option value="sept">Sept<option>
+                            <option value="oct">Oct<option>
+                            <option value="nov">Nov<option>
+                            <option value="dec">Dec<option>
+                        </select>
+                        <select name="year" id="year">
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                            <option value="2027">2027</option>
+                            <option value="2028">2028</option>
+                            <option value="2029">2029</option>
+                            <option value="2030">2030</option>
+                            <option value="2031">2031</option>
+                            <option value="2032">2032</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="t-two-colum">
+                    <img class="payment-method-img" src="/images/paymentmethod.jpg" alt="master visa cards">
+                </div>
+
+            </div>
+
+            <div class="last-row">
+                <a href="/lastpage.html" class="payment-link">CONFIRM</a>
+            </div>
+        </div>
+          <h2 class="exits"><a href="/seat.html"><i class="fa-solid fa-arrow-right-from-bracket exit"></i></a></h2>
+    </div>
+</body>
+</html>
